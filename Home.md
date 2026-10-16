@@ -13,11 +13,11 @@ cd /c/Lin/git-repository
 ### Step 2: Clone the backend repository
 
 ```bash
-git clone [https://github.com/nzlinliu/SupremeK_server.git](https://github.com/nzlinliu/SupremeK_server.git)
+git clone https://github.com/nzlinliu/SupremeK_server.git
 ```
 
 ### Step 3: Clone the frontend repository
 
 ```bash
-git clone [https://github.com/nzlinliu/SupremeK_ui.git](https://github.com/nzlinliu/SupremeK_ui.git)
+git clone https://github.com/nzlinliu/SupremeK_ui.git
 ```
