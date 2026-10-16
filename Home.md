@@ -1,8 +1,6 @@
 # Goal: Master GitHub
 
-## 16/10/2026 — Clone Remote Repositories
-
-Today, I learned how to clone remote GitHub repositories to my local computer.
+## 16/10/2026 — How to Clone Remote Repositories to local computer.
 
 <p align="center">
   <img
@@ -30,8 +28,7 @@ git clone [https://github.com/nzlinliu/SupremeK_server.git](https://github.com/n
 ```bash
 git clone [https://github.com/nzlinliu/SupremeK_ui.git](https://github.com/nzlinliu/SupremeK_ui.git)
 ```
-
-### Additional Learning: Issues, README, and Wiki
+## 16/10/2026 — What Are Issues, README Files, and Wikis Used For?
 
 | Feature | Purpose | Examples |
 |---|---|---|
