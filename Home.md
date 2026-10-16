@@ -33,4 +33,8 @@ git clone [https://github.com/nzlinliu/SupremeK_ui.git](https://github.com/nzlin
 
 ### Additional Learning: Issues, README, and Wiki
 
-I also learned the differences between GitHub Issues, README files, and wikis: **Issues** track bugs and tasks, README files introduce the project and explain how to get started, and wikis provide detailed documentation.
+| Feature | Purpose | Examples |
+|---|---|---|
+| README | Introduces the project and helps users get started. | Project overview, main features, installation instructions, and quick-start steps. |
+| Issues | Tracks bugs, feature requests, and tasks. | Report a login bug, request a new feature, or track a development task. |
+| Wiki | Provides detailed project documentation. | User guides, API documentation, architecture notes, and deployment instructions. |
