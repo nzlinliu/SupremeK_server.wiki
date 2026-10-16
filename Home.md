@@ -1,7 +1,23 @@
+# Goal: Master GitHub
 
-Goal: Master Github
-16/10/2026  learned how to clone a remote repo to local. The specific steps as below:
-<img width="481" height="469" alt="image" src="https://github.com/user-attachments/assets/ac4013a9-74b5-4b78-b283-22df50e7b47a" />
-cd /c/Lin/git-repository 
-git clone https://github.com/username/my-project.git](https://github.com/nzlinliu/SupremeK_server.git)
-git clone https://github.com/nzlinliu/SupremeK_ui.git
+## 16/10/2026 — Clone Remote Repositories
+
+Today, I learned how to clone remote GitHub repositories to my local computer.
+
+### Step 1: Navigate to the local repository directory
+
+```bash
+cd /c/Lin/git-repository
+```
+
+### Step 2: Clone the backend repository
+
+```bash
+git clone [https://github.com/nzlinliu/SupremeK_server.git](https://github.com/nzlinliu/SupremeK_server.git)
+```
+
+### Step 3: Clone the frontend repository
+
+```bash
+git clone [https://github.com/nzlinliu/SupremeK_ui.git](https://github.com/nzlinliu/SupremeK_ui.git)
+```
