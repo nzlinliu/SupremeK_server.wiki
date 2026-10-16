@@ -3,7 +3,14 @@
 ## 16/10/2026 — Clone Remote Repositories
 
 Today, I learned how to clone remote GitHub repositories to my local computer.
-<img width="274" height="283" alt="image" src="https://github.com/user-attachments/assets/87732a6c-3a05-483b-82d0-265b0dc19d47" />
+<p align="center">
+  <img
+    width="274"
+    height="283"
+    alt="image"
+    src="https://github.com/user-attachments/assets/87732a6c-3a05-483b-82d0-265b0dc19d47"
+  />
+</p>
 
 ### Step 1: Navigate to the local repository directory
 
