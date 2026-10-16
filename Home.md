@@ -3,6 +3,7 @@
 ## 16/10/2026 — Clone Remote Repositories
 
 Today, I learned how to clone remote GitHub repositories to my local computer.
+
 <p align="center">
   <img
     width="274"
@@ -21,11 +22,15 @@ cd /c/Lin/git-repository
 ### Step 2: Clone the backend repository
 
 ```bash
-git clone https://github.com/nzlinliu/SupremeK_server.git
+git clone [https://github.com/nzlinliu/SupremeK_server.git](https://github.com/nzlinliu/SupremeK_server.git)
 ```
 
 ### Step 3: Clone the frontend repository
 
 ```bash
-git clone https://github.com/nzlinliu/SupremeK_ui.git
+git clone [https://github.com/nzlinliu/SupremeK_ui.git](https://github.com/nzlinliu/SupremeK_ui.git)
 ```
+
+### Additional Learning: Issues, README, and Wiki
+
+I also learned the differences between GitHub Issues, README files, and wikis: **Issues** track bugs and tasks, README files introduce the project and explain how to get started, and wikis provide detailed documentation.
